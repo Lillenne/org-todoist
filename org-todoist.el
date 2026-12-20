@@ -3554,7 +3554,7 @@ This affects how Todoist links are opened."
   (interactive)
   (browse-url (org-todoist--create-link nil "PROJECTS")))
 
-;;;###autoload
+;;;###autoload (autoload 'org-todoist-dispatch "org-todoist" nil t)
 (transient-define-prefix org-todoist-dispatch ()
   "Org-Todoist interactive interface."
   :refresh-suffixes t
